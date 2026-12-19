@@ -22,6 +22,7 @@ module tb ();
   wire [7:0] uo_out;
   wire [7:0] uio_out;
   wire [7:0] uio_oe;
+  wire [7:0] ua;       // Analog pins: ua[0]=RF_IN, ua[1]=I_OUT, ua[2]=Q_OUT
 
   // Replace tt_um_example with your module name:
   tt_um_example user_project (
@@ -30,6 +31,7 @@ module tb ();
       .uio_in (uio_in),   // IOs: Input path
       .uio_out(uio_out),  // IOs: Output path
       .uio_oe (uio_oe),   // IOs: Enable path (active high: 0=input, 1=output)
+      .ua     (ua),       // Analog pins
       .ena    (ena),      // enable - goes high when design is selected
       .clk    (clk),      // clock
       .rst_n  (rst_n)     // not reset

@@ -10,6 +10,10 @@ project:
   # How many tiles your design occupies? A single tile is about 202x155 uM.
   tiles: "2x2"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
 
+  # How many analog pins does your project use? Set to 0 for no analog pins.
+  # Analog projects (analog_pins > 0): 1x2 or 2x2.
+  analog_pins: 3        # Valid values: 0 to 6
+
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
   top_module:  "tt_um_example"
 
@@ -51,6 +55,14 @@ pinout:
   uio[5]: ""
   uio[6]: ""
   uio[7]: ""
+
+  # Analog pins (SDR front end)
+  ua[0]: "RF_IN"
+  ua[1]: "I_OUT"
+  ua[2]: "Q_OUT"
+  ua[3]: ""
+  ua[4]: ""
+  ua[5]: ""
 
 # Do not change!
 yaml_version: 6
